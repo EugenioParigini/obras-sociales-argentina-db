@@ -1,692 +1,830 @@
 [
   {
     "id": "particular",
-    "nombre": "Particular / Privado",
-    "tipo": "Particular",
+    "nombre": "Particular / Consulta Privada",
     "sigla": "PARTICULAR",
     "codigoRNOS": "N/A",
-    "coberturaNacional": true,
+    "tipo": "Particular",
     "jurisdiccion": "Nacional",
-    "web": ""
+    "cobertura": "Nacional (Sin intermediación)",
+    "sitioOficial": "",
+    "estado": "Activa",
+    "fechaActualizacion": "2026-08-17"
   },
   {
     "id": "osde",
     "nombre": "OSDE Binario",
-    "tipo": "Prepaga",
     "sigla": "OSDE",
     "codigoRNOS": "0-0010-0",
-    "coberturaNacional": true,
+    "tipo": "Prepaga",
     "jurisdiccion": "Nacional",
-    "web": "https://www.osde.com.ar"
+    "cobertura": "Nacional",
+    "sitioOficial": "https://www.osde.com.ar",
+    "estado": "Activa",
+    "fechaActualizacion": "2026-08-17"
   },
   {
     "id": "swiss-medical",
     "nombre": "Swiss Medical Medicina Privada",
-    "tipo": "Prepaga",
     "sigla": "SMG",
     "codigoRNOS": "0-0020-0",
-    "coberturaNacional": true,
+    "tipo": "Prepaga",
     "jurisdiccion": "Nacional",
-    "web": "https://www.swissmedical.com.ar"
+    "cobertura": "Nacional",
+    "sitioOficial": "https://www.swissmedical.com.ar",
+    "estado": "Activa",
+    "fechaActualizacion": "2026-08-17"
   },
   {
     "id": "galeno",
     "nombre": "Galeno Argentina",
-    "tipo": "Prepaga",
     "sigla": "GALENO",
     "codigoRNOS": "0-0030-0",
-    "coberturaNacional": true,
+    "tipo": "Prepaga",
     "jurisdiccion": "Nacional",
-    "web": "https://www.e-galeno.com.ar"
+    "cobertura": "Nacional",
+    "sitioOficial": "https://www.e-galeno.com.ar",
+    "estado": "Activa",
+    "fechaActualizacion": "2026-08-17"
   },
   {
     "id": "sancor-salud",
-    "nombre": "SanCor Salud",
-    "tipo": "Prepaga",
+    "nombre": "SanCor Salud Grupo de Medicina Privada",
     "sigla": "SANCOR",
     "codigoRNOS": "0-0040-0",
-    "coberturaNacional": true,
+    "tipo": "Prepaga",
     "jurisdiccion": "Nacional",
-    "web": "https://www.sancorsalud.com.ar"
+    "cobertura": "Nacional",
+    "sitioOficial": "https://www.sancorsalud.com.ar",
+    "estado": "Activa",
+    "fechaActualizacion": "2026-08-17"
   },
   {
     "id": "medife",
     "nombre": "Medifé Asociación Civil",
-    "tipo": "Prepaga",
     "sigla": "MEDIFE",
     "codigoRNOS": "0-0050-0",
-    "coberturaNacional": true,
+    "tipo": "Prepaga",
     "jurisdiccion": "Nacional",
-    "web": "https://www.medife.com.ar"
+    "cobertura": "Nacional",
+    "sitioOficial": "https://www.medife.com.ar",
+    "estado": "Activa",
+    "fechaActualizacion": "2026-08-17"
   },
   {
     "id": "omint",
     "nombre": "Omint de Servicios de Salud",
-    "tipo": "Prepaga",
     "sigla": "OMINT",
     "codigoRNOS": "0-0060-0",
-    "coberturaNacional": true,
+    "tipo": "Prepaga",
     "jurisdiccion": "Nacional",
-    "web": "https://www.omint.com.ar"
+    "cobertura": "Nacional",
+    "sitioOficial": "https://www.omint.com.ar",
+    "estado": "Activa",
+    "fechaActualizacion": "2026-08-17"
   },
   {
     "id": "medicus",
     "nombre": "Medicus Medicina Prepaga",
-    "tipo": "Prepaga",
     "sigla": "MEDICUS",
     "codigoRNOS": "0-0070-0",
-    "coberturaNacional": true,
+    "tipo": "Prepaga",
     "jurisdiccion": "Nacional",
-    "web": "https://www.medicus.com.ar"
+    "cobertura": "Nacional",
+    "sitioOficial": "https://www.medicus.com.ar",
+    "estado": "Activa",
+    "fechaActualizacion": "2026-08-17"
   },
   {
     "id": "avalian",
-    "nombre": "Avalian Cobertura Médica (ex ACA Salud)",
-    "tipo": "Prepaga",
+    "nombre": "Avalian Cobertura Médica Integral (ex ACA Salud)",
     "sigla": "AVALIAN",
     "codigoRNOS": "0-0080-0",
-    "coberturaNacional": true,
+    "tipo": "Prepaga",
     "jurisdiccion": "Nacional",
-    "web": "https://www.avalian.com"
+    "cobertura": "Nacional",
+    "sitioOficial": "https://www.avalian.com",
+    "estado": "Activa",
+    "fechaActualizacion": "2026-08-17"
   },
   {
     "id": "prevencion-salud",
     "nombre": "Prevención Salud (Grupo Sancor Seguros)",
-    "tipo": "Prepaga",
     "sigla": "PREVENCION",
     "codigoRNOS": "0-0090-0",
-    "coberturaNacional": true,
+    "tipo": "Prepaga",
     "jurisdiccion": "Nacional",
-    "web": "https://www.prevencionsalud.com.ar"
+    "cobertura": "Nacional",
+    "sitioOficial": "https://www.prevencionsalud.com.ar",
+    "estado": "Activa",
+    "fechaActualizacion": "2026-08-17"
   },
   {
     "id": "accord-salud",
-    "nombre": "Accord Salud / Unión Personal",
-    "tipo": "Obra Social / Prepaga",
-    "sigla": "ACCORD / UP",
+    "nombre": "Accord Salud",
+    "sigla": "ACCORD SALUD",
     "codigoRNOS": "1-2640-1",
-    "coberturaNacional": true,
+    "tipo": "Prepaga / Plan Privado",
     "jurisdiccion": "Nacional",
-    "web": "https://www.accordsalud.com.ar"
+    "cobertura": "Nacional",
+    "sitioOficial": "https://www.accordsalud.com.ar",
+    "estado": "Activa",
+    "fechaActualizacion": "2026-08-17"
   },
   {
     "id": "union-personal",
     "nombre": "Obra Social de la Unión del Personal Civil de la Nación (UPCN)",
-    "tipo": "Obra Social Nacional",
     "sigla": "UNION PERSONAL",
     "codigoRNOS": "1-2640-1",
-    "coberturaNacional": true,
+    "tipo": "Obra Social Nacional",
     "jurisdiccion": "Nacional",
-    "web": "https://www.unionpersonal.com.ar"
+    "cobertura": "Nacional",
+    "sitioOficial": "https://www.unionpersonal.com.ar",
+    "estado": "Activa",
+    "fechaActualizacion": "2026-08-17"
   },
   {
     "id": "pami",
     "nombre": "Instituto Nacional de Servicios Sociales para Jubilados y Pensionados",
-    "tipo": "Obra Social Nacional",
     "sigla": "PAMI / INSSJP",
     "codigoRNOS": "5-0080-0",
-    "coberturaNacional": true,
+    "tipo": "Obra Social Nacional",
     "jurisdiccion": "Nacional",
-    "web": "https://www.pami.org.ar"
+    "cobertura": "Nacional",
+    "sitioOficial": "https://www.pami.org.ar",
+    "estado": "Activa",
+    "fechaActualizacion": "2026-08-17"
   },
   {
     "id": "ioma",
     "nombre": "Instituto de Obra Médico Asistencial de la Provincia de Buenos Aires",
-    "tipo": "Obra Social Provincial",
     "sigla": "IOMA",
     "codigoRNOS": "Provincial-BA",
-    "coberturaNacional": false,
+    "tipo": "Obra Social Provincial",
     "jurisdiccion": "Buenos Aires",
-    "web": "https://www.ioma.gba.gob.ar"
+    "cobertura": "Provincial (Buenos Aires)",
+    "sitioOficial": "https://www.ioma.gba.gob.ar",
+    "estado": "Activa",
+    "fechaActualizacion": "2026-08-17"
   },
   {
     "id": "iapos",
     "nombre": "Instituto Autárquico Provincial de Obra Social de Santa Fe",
-    "tipo": "Obra Social Provincial",
     "sigla": "IAPOS",
     "codigoRNOS": "Provincial-SF",
-    "coberturaNacional": false,
+    "tipo": "Obra Social Provincial",
     "jurisdiccion": "Santa Fe",
-    "web": "https://www.santafe.gob.ar/iapos"
+    "cobertura": "Provincial (Santa Fe)",
+    "sitioOficial": "https://www.santafe.gob.ar/iapos",
+    "estado": "Activa",
+    "fechaActualizacion": "2026-08-17"
   },
   {
     "id": "apross",
     "nombre": "Administración Provincial del Seguro de Salud de Córdoba",
-    "tipo": "Obra Social Provincial",
     "sigla": "APROSS",
     "codigoRNOS": "Provincial-CBA",
-    "coberturaNacional": false,
+    "tipo": "Obra Social Provincial",
     "jurisdiccion": "Córdoba",
-    "web": "https://www.apross.gov.ar"
+    "cobertura": "Provincial (Córdoba)",
+    "sitioOficial": "https://www.apross.gov.ar",
+    "estado": "Activa",
+    "fechaActualizacion": "2026-08-17"
   },
   {
     "id": "osep-mendoza",
     "nombre": "Obra Social de Empleados Públicos de Mendoza",
-    "tipo": "Obra Social Provincial",
     "sigla": "OSEP MENDOZA",
     "codigoRNOS": "Provincial-MDZ",
-    "coberturaNacional": false,
+    "tipo": "Obra Social Provincial",
     "jurisdiccion": "Mendoza",
-    "web": "https://osep.mendoza.gov.ar"
+    "cobertura": "Provincial (Mendoza)",
+    "sitioOficial": "https://osep.mendoza.gov.ar",
+    "estado": "Activa",
+    "fechaActualizacion": "2026-08-17"
   },
   {
     "id": "osep-catamarca",
     "nombre": "Obra Social de Empleados Públicos de Catamarca",
-    "tipo": "Obra Social Provincial",
     "sigla": "OSEP CATAMARCA",
     "codigoRNOS": "Provincial-CAT",
-    "coberturaNacional": false,
+    "tipo": "Obra Social Provincial",
     "jurisdiccion": "Catamarca",
-    "web": "https://www.osep.gob.ar"
+    "cobertura": "Provincial (Catamarca)",
+    "sitioOficial": "https://www.osep.gob.ar",
+    "estado": "Activa",
+    "fechaActualizacion": "2026-08-17"
   },
   {
     "id": "ips-misiones",
     "nombre": "Instituto de Previsión Social de Misiones",
-    "tipo": "Obra Social Provincial",
     "sigla": "IPS MISIONES",
     "codigoRNOS": "Provincial-MIS",
-    "coberturaNacional": false,
+    "tipo": "Obra Social Provincial",
     "jurisdiccion": "Misiones",
-    "web": "https://ipsmisiones.com.ar"
+    "cobertura": "Provincial (Misiones)",
+    "sitioOficial": "https://ipsmisiones.com.ar",
+    "estado": "Activa",
+    "fechaActualizacion": "2026-08-17"
   },
   {
     "id": "ips-salta",
     "nombre": "Instituto Provincial de Salud de Salta",
-    "tipo": "Obra Social Provincial",
     "sigla": "IPS SALTA",
     "codigoRNOS": "Provincial-SLA",
-    "coberturaNacional": false,
+    "tipo": "Obra Social Provincial",
     "jurisdiccion": "Salta",
-    "web": "https://ipssalta.gov.ar"
+    "cobertura": "Provincial (Salta)",
+    "sitioOficial": "https://ipssalta.gov.ar",
+    "estado": "Activa",
+    "fechaActualizacion": "2026-08-17"
   },
   {
     "id": "ips-corrientes",
-    "nombre": "Instituto de Previsión Social de Corrientes / IOSCOR",
-    "tipo": "Obra Social Provincial",
+    "nombre": "Instituto de Obra Social de Corrientes / Instituto de Previsión Social",
     "sigla": "IOSCOR / IPS",
     "codigoRNOS": "Provincial-CRR",
-    "coberturaNacional": false,
+    "tipo": "Obra Social Provincial",
     "jurisdiccion": "Corrientes",
-    "web": "https://www.ioscor.gob.ar"
+    "cobertura": "Provincial (Corrientes)",
+    "sitioOficial": "https://www.ioscor.gob.ar",
+    "estado": "Activa",
+    "fechaActualizacion": "2026-08-17"
   },
   {
     "id": "insssep-chaco",
     "nombre": "Instituto de Seguridad Social, Seguros y Préstamos del Chaco",
-    "tipo": "Obra Social Provincial",
     "sigla": "INSSSEP",
     "codigoRNOS": "Provincial-CHA",
-    "coberturaNacional": false,
+    "tipo": "Obra Social Provincial",
     "jurisdiccion": "Chaco",
-    "web": "https://www.insssep.gob.ar"
+    "cobertura": "Provincial (Chaco)",
+    "sitioOficial": "https://www.insssep.gob.ar",
+    "estado": "Activa",
+    "fechaActualizacion": "2026-08-17"
   },
   {
     "id": "iosper-entre-rios",
     "nombre": "Instituto de Obra Social de la Provincia de Entre Ríos",
-    "tipo": "Obra Social Provincial",
     "sigla": "IOSPER",
     "codigoRNOS": "Provincial-ER",
-    "coberturaNacional": false,
+    "tipo": "Obra Social Provincial",
     "jurisdiccion": "Entre Ríos",
-    "web": "https://www.iosper.gov.ar"
+    "cobertura": "Provincial (Entre Ríos)",
+    "sitioOficial": "https://www.iosper.gov.ar",
+    "estado": "Activa",
+    "fechaActualizacion": "2026-08-17"
   },
   {
     "id": "dosep-san-luis",
     "nombre": "Dirección de Obra Social del Estado Provincial de San Luis",
-    "tipo": "Obra Social Provincial",
     "sigla": "DOSEP",
     "codigoRNOS": "Provincial-SL",
-    "coberturaNacional": false,
+    "tipo": "Obra Social Provincial",
     "jurisdiccion": "San Luis",
-    "web": "http://dosep.sanluis.gov.ar"
+    "cobertura": "Provincial (San Luis)",
+    "sitioOficial": "http://dosep.sanluis.gov.ar",
+    "estado": "Activa",
+    "fechaActualizacion": "2026-08-17"
   },
   {
     "id": "issn-neuquen",
     "nombre": "Instituto de Seguridad Social del Neuquén",
-    "tipo": "Obra Social Provincial",
     "sigla": "ISSN",
     "codigoRNOS": "Provincial-NQN",
-    "coberturaNacional": false,
+    "tipo": "Obra Social Provincial",
     "jurisdiccion": "Neuquén",
-    "web": "https://www.issn.gov.ar"
+    "cobertura": "Provincial (Neuquén)",
+    "sitioOficial": "https://www.issn.gov.ar",
+    "estado": "Activa",
+    "fechaActualizacion": "2026-08-17"
   },
   {
     "id": "ipross-rio-negro",
     "nombre": "Instituto Provincial del Seguro de Salud de Río Negro",
-    "tipo": "Obra Social Provincial",
     "sigla": "IPROSS",
     "codigoRNOS": "Provincial-RN",
-    "coberturaNacional": false,
+    "tipo": "Obra Social Provincial",
     "jurisdiccion": "Río Negro",
-    "web": "https://ipross.rionegro.gov.ar"
+    "cobertura": "Provincial (Río Negro)",
+    "sitioOficial": "https://ipross.rionegro.gov.ar",
+    "estado": "Activa",
+    "fechaActualizacion": "2026-08-17"
   },
   {
     "id": "seros-chubut",
     "nombre": "Instituto de Seguridad Social y Seguros del Chubut (SEROS)",
-    "tipo": "Obra Social Provincial",
     "sigla": "SEROS / ISSyS",
     "codigoRNOS": "Provincial-CHU",
-    "coberturaNacional": false,
+    "tipo": "Obra Social Provincial",
     "jurisdiccion": "Chubut",
-    "web": "https://www.issys.gov.ar"
+    "cobertura": "Provincial (Chubut)",
+    "sitioOficial": "https://www.issys.gov.ar",
+    "estado": "Activa",
+    "fechaActualizacion": "2026-08-17"
   },
   {
     "id": "isj-jujuy",
     "nombre": "Instituto de Seguros de Jujuy",
-    "tipo": "Obra Social Provincial",
     "sigla": "ISJ",
     "codigoRNOS": "Provincial-JUJ",
-    "coberturaNacional": false,
+    "tipo": "Obra Social Provincial",
     "jurisdiccion": "Jujuy",
-    "web": "http://isj.gov.ar"
+    "cobertura": "Provincial (Jujuy)",
+    "sitioOficial": "http://isj.gov.ar",
+    "estado": "Activa",
+    "fechaActualizacion": "2026-08-17"
   },
   {
     "id": "iosep-santiago",
     "nombre": "Instituto de Obra Social del Empleado Provincial de Santiago del Estero",
-    "tipo": "Obra Social Provincial",
     "sigla": "IOSEP",
     "codigoRNOS": "Provincial-SDE",
-    "coberturaNacional": false,
+    "tipo": "Obra Social Provincial",
     "jurisdiccion": "Santiago del Estero",
-    "web": "https://www.iosep.gob.ar"
+    "cobertura": "Provincial (Santiago del Estero)",
+    "sitioOficial": "https://www.iosep.gob.ar",
+    "estado": "Activa",
+    "fechaActualizacion": "2026-08-17"
   },
   {
     "id": "sempre-la-pampa",
     "nombre": "Servicio Médico Previsional de La Pampa",
-    "tipo": "Obra Social Provincial",
     "sigla": "SEMPRE",
     "codigoRNOS": "Provincial-LP",
-    "coberturaNacional": false,
+    "tipo": "Obra Social Provincial",
     "jurisdiccion": "La Pampa",
-    "web": "https://www.isslapampa.gob.ar/sempre"
+    "cobertura": "Provincial (La Pampa)",
+    "sitioOficial": "https://www.isslapampa.gob.ar/sempre",
+    "estado": "Activa",
+    "fechaActualizacion": "2026-08-17"
   },
   {
     "id": "dos-san-juan",
     "nombre": "Dirección de Obra Social de San Juan",
-    "tipo": "Obra Social Provincial",
     "sigla": "DOS SAN JUAN",
     "codigoRNOS": "Provincial-SJ",
-    "coberturaNacional": false,
+    "tipo": "Obra Social Provincial",
     "jurisdiccion": "San Juan",
-    "web": "https://obrasocial.sanjuan.gob.ar"
+    "cobertura": "Provincial (San Juan)",
+    "sitioOficial": "https://obrasocial.sanjuan.gob.ar",
+    "estado": "Activa",
+    "fechaActualizacion": "2026-08-17"
   },
   {
     "id": "apos-la-rioja",
     "nombre": "Administración Provincial de Obra Social de La Rioja",
-    "tipo": "Obra Social Provincial",
     "sigla": "APOS",
     "codigoRNOS": "Provincial-LR",
-    "coberturaNacional": false,
+    "tipo": "Obra Social Provincial",
     "jurisdiccion": "La Rioja",
-    "web": "https://aposlr.gob.ar"
+    "cobertura": "Provincial (La Rioja)",
+    "sitioOficial": "https://aposlr.gob.ar",
+    "estado": "Activa",
+    "fechaActualizacion": "2026-08-17"
   },
   {
     "id": "iosfa",
     "nombre": "Instituto de Obra Social de las Fuerzas Armadas y de Seguridad",
-    "tipo": "Obra Social Nacional Especial",
     "sigla": "IOSFA",
     "codigoRNOS": "5-0020-0",
-    "coberturaNacional": true,
+    "tipo": "Obra Social Especial",
     "jurisdiccion": "Nacional",
-    "web": "https://iosfa.gob.ar"
+    "cobertura": "Nacional",
+    "sitioOficial": "https://iosfa.gob.ar",
+    "estado": "Activa",
+    "fechaActualizacion": "2026-08-17"
   },
   {
     "id": "ospjn",
     "nombre": "Obra Social del Poder Judicial de la Nación",
-    "tipo": "Obra Social Nacional Especial",
     "sigla": "OSPJN",
     "codigoRNOS": "9-0010-0",
-    "coberturaNacional": true,
+    "tipo": "Obra Social Especial",
     "jurisdiccion": "Nacional",
-    "web": "https://www.ospjn.gov.ar"
+    "cobertura": "Nacional",
+    "sitioOficial": "https://www.ospjn.gov.ar",
+    "estado": "Activa",
+    "fechaActualizacion": "2026-08-17"
   },
   {
     "id": "das-congreso",
     "nombre": "Dirección de Ayuda Social del Congreso de la Nación",
-    "tipo": "Obra Social Especial",
     "sigla": "DAS",
     "codigoRNOS": "9-0020-0",
-    "coberturaNacional": true,
+    "tipo": "Obra Social Especial",
     "jurisdiccion": "Nacional",
-    "web": "https://www.das.gob.ar"
+    "cobertura": "Nacional",
+    "sitioOficial": "https://www.das.gob.ar",
+    "estado": "Activa",
+    "fechaActualizacion": "2026-08-17"
   },
   {
     "id": "dosuba",
     "nombre": "Dirección de Obra Social de la Universidad de Buenos Aires",
-    "tipo": "Obra Social Universitaria",
     "sigla": "DOSUBA",
     "codigoRNOS": "7-0010-0",
-    "coberturaNacional": false,
+    "tipo": "Obra Social Universitaria",
     "jurisdiccion": "CABA / Bs. As.",
-    "web": "https://www.dosuba.uba.ar"
+    "cobertura": "Regional (CABA / AMBA)",
+    "sitioOficial": "https://www.dosuba.uba.ar",
+    "estado": "Activa",
+    "fechaActualizacion": "2026-08-17"
   },
   {
     "id": "daspu",
     "nombre": "Dirección de Asistencia Social del Personal de la Universidad Nacional de Córdoba",
-    "tipo": "Obra Social Universitaria",
     "sigla": "DASPU",
     "codigoRNOS": "7-0020-0",
-    "coberturaNacional": false,
+    "tipo": "Obra Social Universitaria",
     "jurisdiccion": "Córdoba",
-    "web": "https://daspu.com.ar"
+    "cobertura": "Provincial (Córdoba)",
+    "sitioOficial": "https://daspu.com.ar",
+    "estado": "Activa",
+    "fechaActualizacion": "2026-08-17"
   },
   {
     "id": "osecac",
     "nombre": "Obra Social de Empleados de Comercio y Actividades Civiles",
-    "tipo": "Obra Social Sindical",
     "sigla": "OSECAC",
     "codigoRNOS": "1-0620-3",
-    "coberturaNacional": true,
+    "tipo": "Obra Social Sindical",
     "jurisdiccion": "Nacional",
-    "web": "https://www.osecac.org.ar"
+    "cobertura": "Nacional",
+    "sitioOficial": "https://www.osecac.org.ar",
+    "estado": "Activa",
+    "fechaActualizacion": "2026-08-17"
   },
   {
     "id": "osdepym",
     "nombre": "Obra Social de Empresarios, Profesionales y Monotributistas",
-    "tipo": "Obra Social",
     "sigla": "OSDEPYM",
     "codigoRNOS": "4-0080-0",
-    "coberturaNacional": true,
+    "tipo": "Obra Social de Dirección",
     "jurisdiccion": "Nacional",
-    "web": "https://www.osdepym.com.ar"
+    "cobertura": "Nacional",
+    "sitioOficial": "https://www.osdepym.com.ar",
+    "estado": "Activa",
+    "fechaActualizacion": "2026-08-17"
   },
   {
     "id": "osmata",
     "nombre": "Obra Social del Sindicato de Mecánicos y Afines del Transporte Automotor",
-    "tipo": "Obra Social Sindical",
     "sigla": "OSMATA",
     "codigoRNOS": "1-1220-4",
-    "coberturaNacional": true,
+    "tipo": "Obra Social Sindical",
     "jurisdiccion": "Nacional",
-    "web": "https://www.osmata.com.ar"
+    "cobertura": "Nacional",
+    "sitioOficial": "https://www.osmata.com.ar",
+    "estado": "Activa",
+    "fechaActualizacion": "2026-08-17"
   },
   {
     "id": "uocra-construir-salud",
     "nombre": "Obra Social del Personal de la Construcción (Construir Salud)",
-    "tipo": "Obra Social Sindical",
     "sigla": "UOCRA / CONSTRUIR SALUD",
     "codigoRNOS": "1-0570-1",
-    "coberturaNacional": true,
+    "tipo": "Obra Social Sindical",
     "jurisdiccion": "Nacional",
-    "web": "https://www.construirsalud.com.ar"
+    "cobertura": "Nacional",
+    "sitioOficial": "https://www.construirsalud.com.ar",
+    "estado": "Activa",
+    "fechaActualizacion": "2026-08-17"
   },
   {
     "id": "osuthgra",
     "nombre": "Obra Social de la Unión de Trabajadores Hoteleros y Gastronómicos de la República Argentina",
-    "tipo": "Obra Social Sindical",
     "sigla": "OSUTHGRA",
     "codigoRNOS": "1-0880-1",
-    "coberturaNacional": true,
+    "tipo": "Obra Social Sindical",
     "jurisdiccion": "Nacional",
-    "web": "https://www.osuthgra.org.ar"
+    "cobertura": "Nacional",
+    "sitioOficial": "https://www.osuthgra.org.ar",
+    "estado": "Activa",
+    "fechaActualizacion": "2026-08-17"
   },
   {
     "id": "ospsa-sanidad",
     "nombre": "Obra Social del Personal de la Sanidad Argentina",
-    "tipo": "Obra Social Sindical",
     "sigla": "OSPSA / SANIDAD",
     "codigoRNOS": "1-1800-4",
-    "coberturaNacional": true,
+    "tipo": "Obra Social Sindical",
     "jurisdiccion": "Nacional",
-    "web": "https://www.sanidad.org.ar"
+    "cobertura": "Nacional",
+    "sitioOficial": "https://www.sanidad.org.ar",
+    "estado": "Activa",
+    "fechaActualizacion": "2026-08-17"
   },
   {
     "id": "osplad",
     "nombre": "Obra Social para la Actividad Docente",
-    "tipo": "Obra Social Sindical",
     "sigla": "OSPLAD",
     "codigoRNOS": "1-2550-3",
-    "coberturaNacional": true,
+    "tipo": "Obra Social Sindical",
     "jurisdiccion": "Nacional",
-    "web": "https://www.osplad.org.ar"
+    "cobertura": "Nacional",
+    "sitioOficial": "https://www.osplad.org.ar",
+    "estado": "Activa",
+    "fechaActualizacion": "2026-08-17"
   },
   {
     "id": "osdop",
     "nombre": "Obra Social de Docentes Particulares (SADOP)",
-    "tipo": "Obra Social Sindical",
     "sigla": "OSDOP",
     "codigoRNOS": "1-0740-8",
-    "coberturaNacional": true,
+    "tipo": "Obra Social Sindical",
     "jurisdiccion": "Nacional",
-    "web": "https://www.osdop.org.ar"
+    "cobertura": "Nacional",
+    "sitioOficial": "https://www.osdop.org.ar",
+    "estado": "Activa",
+    "fechaActualizacion": "2026-08-17"
   },
   {
     "id": "osseg",
     "nombre": "Obra Social del Seguro y Reaseguros",
-    "tipo": "Obra Social Sindical",
     "sigla": "OSSEG",
     "codigoRNOS": "1-1970-4",
-    "coberturaNacional": true,
+    "tipo": "Obra Social Sindical",
     "jurisdiccion": "Nacional",
-    "web": "https://www.osseg.org.ar"
+    "cobertura": "Nacional",
+    "sitioOficial": "https://www.osseg.org.ar",
+    "estado": "Activa",
+    "fechaActualizacion": "2026-08-17"
   },
   {
     "id": "ospe",
     "nombre": "Obra Social de Petroleros (OSPE)",
-    "tipo": "Obra Social",
     "sigla": "OSPE",
     "codigoRNOS": "1-1580-9",
-    "coberturaNacional": true,
+    "tipo": "Obra Social Sindical",
     "jurisdiccion": "Nacional",
-    "web": "https://www.ospesalud.com.ar"
+    "cobertura": "Nacional",
+    "sitioOficial": "https://www.ospesalud.com.ar",
+    "estado": "Activa",
+    "fechaActualizacion": "2026-08-17"
   },
   {
     "id": "ospepri",
     "nombre": "Obra Social de Petroleros Privados de Río Negro, Neuquén y La Pampa (Meopp)",
-    "tipo": "Obra Social",
     "sigla": "OSPEPRI / MEOPP",
     "codigoRNOS": "1-1600-4",
-    "coberturaNacional": false,
+    "tipo": "Obra Social Sindical",
     "jurisdiccion": "Patagonia Norte",
-    "web": "https://meoppsalud.org.ar"
+    "cobertura": "Regional (Neuquén, Río Negro, La Pampa)",
+    "sitioOficial": "https://meoppsalud.org.ar",
+    "estado": "Activa",
+    "fechaActualizacion": "2026-08-17"
   },
   {
     "id": "luis-pasteur",
     "nombre": "Obra Social del Personal de Dirección de la Sanidad Argentina (Luis Pasteur)",
-    "tipo": "Obra Social de Dirección",
     "sigla": "LUIS PASTEUR",
     "codigoRNOS": "4-0070-3",
-    "coberturaNacional": true,
+    "tipo": "Obra Social de Dirección",
     "jurisdiccion": "Nacional",
-    "web": "https://www.oslpasteur.com.ar"
+    "cobertura": "Nacional",
+    "sitioOficial": "https://www.oslpasteur.com.ar",
+    "estado": "Activa",
+    "fechaActualizacion": "2026-08-17"
   },
   {
     "id": "bancaria-osba",
     "nombre": "Instituto de Servicios Sociales Bancarios (La Bancaria)",
-    "tipo": "Obra Social Sindical",
     "sigla": "LA BANCARIA / OSBA",
     "codigoRNOS": "1-0280-9",
-    "coberturaNacional": true,
+    "tipo": "Obra Social Sindical",
     "jurisdiccion": "Nacional",
-    "web": "https://www.osba.org.ar"
+    "cobertura": "Nacional",
+    "sitioOficial": "https://www.osba.org.ar",
+    "estado": "Activa",
+    "fechaActualizacion": "2026-08-17"
   },
   {
     "id": "osfatlyf",
     "nombre": "Obra Social de la Federación Argentina de Trabajadores de Luz y Fuerza",
-    "tipo": "Obra Social Sindical",
     "sigla": "OSFATLYF",
     "codigoRNOS": "1-1020-0",
-    "coberturaNacional": true,
+    "tipo": "Obra Social Sindical",
     "jurisdiccion": "Nacional",
-    "web": "https://www.osfatlyf.org"
+    "cobertura": "Nacional",
+    "sitioOficial": "https://www.osfatlyf.org",
+    "estado": "Activa",
+    "fechaActualizacion": "2026-08-17"
   },
   {
     "id": "osfe",
     "nombre": "Obra Social Ferroviaria",
-    "tipo": "Obra Social Sindical",
     "sigla": "OSFE",
     "codigoRNOS": "1-0780-2",
-    "coberturaNacional": true,
+    "tipo": "Obra Social Sindical",
     "jurisdiccion": "Nacional",
-    "web": "https://www.osfe.org.ar"
+    "cobertura": "Nacional",
+    "sitioOficial": "https://www.osfe.org.ar",
+    "estado": "Activa",
+    "fechaActualizacion": "2026-08-17"
   },
   {
     "id": "ospat",
     "nombre": "Obra Social del Personal de la Actividad del Turf",
-    "tipo": "Obra Social Sindical",
     "sigla": "OSPAT",
     "codigoRNOS": "1-2360-8",
-    "coberturaNacional": true,
+    "tipo": "Obra Social Sindical",
     "jurisdiccion": "Nacional",
-    "web": "https://www.ospat.com.ar"
+    "cobertura": "Nacional",
+    "sitioOficial": "https://www.ospat.com.ar",
+    "estado": "Activa",
+    "fechaActualizacion": "2026-08-17"
   },
   {
     "id": "osap",
     "nombre": "Asociación Mutual del Personal de Aceros Paraná (OSAP)",
-    "tipo": "Mutual / Prepaga Regional",
     "sigla": "OSAP",
     "codigoRNOS": "0-0110-0",
-    "coberturaNacional": false,
+    "tipo": "Mutual / Prepaga Regional",
     "jurisdiccion": "Buenos Aires / Santa Fe",
-    "web": "https://www.osap.org.ar"
+    "cobertura": "Regional (San Nicolás, Rosario, Ramallo)",
+    "sitioOficial": "https://www.osap.org.ar",
+    "estado": "Activa",
+    "fechaActualizacion": "2026-08-17"
   },
   {
     "id": "boreal",
     "nombre": "Boreal Cobertura de Salud",
-    "tipo": "Prepaga Regional",
     "sigla": "BOREAL",
     "codigoRNOS": "0-0120-0",
-    "coberturaNacional": false,
+    "tipo": "Prepaga Regional",
     "jurisdiccion": "NOA / Cuyo / Centro",
-    "web": "https://borealsalud.com.ar"
+    "cobertura": "Regional (Tucumán, Salta, Jujuy, Córdoba, Mendoza)",
+    "sitioOficial": "https://borealsalud.com.ar",
+    "estado": "Activa",
+    "fechaActualizacion": "2026-08-17"
   },
   {
     "id": "federada-salud",
     "nombre": "Federada Salud (Federada 25 de Junio)",
-    "tipo": "Mutual / Prepaga",
     "sigla": "FEDERADA SALUD",
     "codigoRNOS": "0-0130-0",
-    "coberturaNacional": true,
+    "tipo": "Mutual / Prepaga",
     "jurisdiccion": "Nacional",
-    "web": "https://www.federada.com"
+    "cobertura": "Nacional",
+    "sitioOficial": "https://www.federada.com",
+    "estado": "Activa",
+    "fechaActualizacion": "2026-08-17"
   },
   {
     "id": "hominis",
     "nombre": "Hominis Medicina Prepaga (Sanatorio Güemes)",
-    "tipo": "Prepaga",
     "sigla": "HOMINIS",
     "codigoRNOS": "0-0140-0",
-    "coberturaNacional": false,
-    "jurisdiccion": "AMBA / CABA",
-    "web": "https://www.hominis.com.ar"
+    "tipo": "Prepaga",
+    "jurisdiccion": "CABA / AMBA",
+    "cobertura": "Regional (CABA / Gran Buenos Aires)",
+    "sitioOficial": "https://www.hominis.com.ar",
+    "estado": "Activa",
+    "fechaActualizacion": "2026-08-17"
   },
   {
     "id": "bristol-medicine",
     "nombre": "Bristol Medicine",
-    "tipo": "Prepaga",
     "sigla": "BRISTOL",
     "codigoRNOS": "0-0150-0",
-    "coberturaNacional": true,
+    "tipo": "Prepaga",
     "jurisdiccion": "Nacional",
-    "web": "https://www.bristolmedicine.com.ar"
+    "cobertura": "Nacional",
+    "sitioOficial": "https://www.bristolmedicine.com.ar",
+    "estado": "Activa",
+    "fechaActualizacion": "2026-08-17"
   },
   {
     "id": "sipssa",
     "nombre": "SIPSSA Medicina Prepaga",
-    "tipo": "Prepaga Regional",
     "sigla": "SIPSSA",
     "codigoRNOS": "0-0160-0",
-    "coberturaNacional": false,
+    "tipo": "Prepaga Regional",
     "jurisdiccion": "Córdoba",
-    "web": "https://sipssa.com.ar"
+    "cobertura": "Provincial (Córdoba)",
+    "sitioOficial": "https://sipssa.com.ar",
+    "estado": "Activa",
+    "fechaActualizacion": "2026-08-17"
   },
   {
     "id": "osfymt",
     "nombre": "Obra Social de Farmacéuticos y Bioquímicos",
-    "tipo": "Obra Social Sindical",
     "sigla": "OSFYMT",
     "codigoRNOS": "1-0790-1",
-    "coberturaNacional": true,
+    "tipo": "Obra Social Sindical",
     "jurisdiccion": "Nacional",
-    "web": "https://www.osfymt.org.ar"
+    "cobertura": "Nacional",
+    "sitioOficial": "https://www.osfymt.org.ar",
+    "estado": "Activa",
+    "fechaActualizacion": "2026-08-17"
   },
   {
     "id": "osapm",
     "nombre": "Obra Social de Agentes de Propaganda Médica (Visitadores Médicos)",
-    "tipo": "Obra Social Sindical",
     "sigla": "OSAPM",
     "codigoRNOS": "1-0210-6",
-    "coberturaNacional": true,
+    "tipo": "Obra Social Sindical",
     "jurisdiccion": "Nacional",
-    "web": "https://www.apm.org.ar"
+    "cobertura": "Nacional",
+    "sitioOficial": "https://www.apm.org.ar",
+    "estado": "Activa",
+    "fechaActualizacion": "2026-08-17"
   },
   {
     "id": "ospil",
     "nombre": "Obra Social del Personal de la Industria Lechera (ATILRA)",
-    "tipo": "Obra Social Sindical",
     "sigla": "OSPIL / ATILRA",
     "codigoRNOS": "1-0940-2",
-    "coberturaNacional": true,
+    "tipo": "Obra Social Sindical",
     "jurisdiccion": "Nacional",
-    "web": "https://www.ospil.com.ar"
+    "cobertura": "Nacional",
+    "sitioOficial": "https://www.ospil.com.ar",
+    "estado": "Activa",
+    "fechaActualizacion": "2026-08-17"
   },
   {
     "id": "ospic",
     "nombre": "Obra Social del Personal de la Industria del Caucho",
-    "tipo": "Obra Social Sindical",
     "sigla": "OSPIC",
     "codigoRNOS": "1-0440-7",
-    "coberturaNacional": true,
+    "tipo": "Obra Social Sindical",
     "jurisdiccion": "Nacional",
-    "web": "https://www.ospic.com.ar"
+    "cobertura": "Nacional",
+    "sitioOficial": "https://www.ospic.com.ar",
+    "estado": "Activa",
+    "fechaActualizacion": "2026-08-17"
   },
   {
     "id": "ospida",
     "nombre": "Obra Social del Personal de Imprentas, Diarios y Afines",
-    "tipo": "Obra Social Sindical",
     "sigla": "OSPIDA",
     "codigoRNOS": "1-0910-5",
-    "coberturaNacional": true,
+    "tipo": "Obra Social Sindical",
     "jurisdiccion": "Nacional",
-    "web": "https://www.ospida.org.ar"
+    "cobertura": "Nacional",
+    "sitioOficial": "https://www.ospida.org.ar",
+    "estado": "Activa",
+    "fechaActualizacion": "2026-08-17"
   },
   {
     "id": "ospore",
     "nombre": "Obra Social del Personal de Organismos de Control Externo",
-    "tipo": "Obra Social",
     "sigla": "OSPORE",
     "codigoRNOS": "1-1490-1",
-    "coberturaNacional": true,
+    "tipo": "Obra Social Sindical",
     "jurisdiccion": "Nacional",
-    "web": "https://www.ospore.org.ar"
+    "cobertura": "Nacional",
+    "sitioOficial": "https://www.ospore.org.ar",
+    "estado": "Activa",
+    "fechaActualizacion": "2026-08-17"
   },
   {
     "id": "osa-actores",
     "nombre": "Obra Social de Actores",
-    "tipo": "Obra Social Sindical",
     "sigla": "OSA",
     "codigoRNOS": "1-0020-7",
-    "coberturaNacional": true,
+    "tipo": "Obra Social Sindical",
     "jurisdiccion": "Nacional",
-    "web": "https://www.actores.org.ar"
+    "cobertura": "Nacional",
+    "sitioOficial": "https://www.actores.org.ar",
+    "estado": "Activa",
+    "fechaActualizacion": "2026-08-17"
   },
   {
     "id": "osam-minera",
     "nombre": "Obra Social de la Actividad Minera",
-    "tipo": "Obra Social Sindical",
     "sigla": "OSAM",
     "codigoRNOS": "1-1140-5",
-    "coberturaNacional": true,
+    "tipo": "Obra Social Sindical",
     "jurisdiccion": "Nacional",
-    "web": "https://www.osam.org.ar"
+    "cobertura": "Nacional",
+    "sitioOficial": "https://www.osam.org.ar",
+    "estado": "Activa",
+    "fechaActualizacion": "2026-08-17"
   },
   {
     "id": "osmecon",
     "nombre": "OSMECON Salud (Círculos Médicos de la Provincia de Buenos Aires)",
-    "tipo": "Prepaga / Entidad Médica",
     "sigla": "OSMECON",
     "codigoRNOS": "0-0170-0",
-    "coberturaNacional": false,
+    "tipo": "Prepaga / Entidad Médica",
     "jurisdiccion": "Buenos Aires",
-    "web": "https://www.osmecon.com.ar"
+    "cobertura": "Provincial (Buenos Aires)",
+    "sitioOficial": "https://www.osmecon.com.ar",
+    "estado": "Activa",
+    "fechaActualizacion": "2026-08-17"
   },
   {
     "id": "obsba",
     "nombre": "Obra Social de la Ciudad de Buenos Aires (ObSBA)",
-    "tipo": "Obra Social Municipal / CABA",
     "sigla": "ObSBA",
     "codigoRNOS": "Provincial-CABA",
-    "coberturaNacional": false,
+    "tipo": "Obra Social Municipal / CABA",
     "jurisdiccion": "CABA",
-    "web": "https://www.obsba.org.ar"
+    "cobertura": "Local (Ciudad Autónoma de Buenos Aires)",
+    "sitioOficial": "https://www.obsba.org.ar",
+    "estado": "Activa",
+    "fechaActualizacion": "2026-08-17"
   }
 ]
