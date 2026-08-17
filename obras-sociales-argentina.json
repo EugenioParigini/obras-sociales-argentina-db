@@ -1,0 +1,150 @@
+[
+  {
+    "id": "particular",
+    "nombre": "Particular / Privado",
+    "tipo": "Particular",
+    "sigla": "PARTICULAR",
+    "coberturaNacional": true
+  },
+  {
+    "id": "osde",
+    "nombre": "OSDE Binario",
+    "tipo": "Prepaga",
+    "sigla": "OSDE",
+    "codigoRNOS": "0-0010-0",
+    "coberturaNacional": true
+  },
+  {
+    "id": "swiss-medical",
+    "nombre": "Swiss Medical",
+    "tipo": "Prepaga",
+    "sigla": "SMG",
+    "coberturaNacional": true
+  },
+  {
+    "id": "galeno",
+    "nombre": "Galeno Argentina",
+    "tipo": "Prepaga",
+    "sigla": "GALENO",
+    "coberturaNacional": true
+  },
+  {
+    "id": "pami",
+    "nombre": "Instituto Nacional de Servicios Sociales para Jubilados y Pensionados",
+    "tipo": "Obra Social Nacional",
+    "sigla": "PAMI / INSSJP",
+    "codigoRNOS": "5-0080-0",
+    "coberturaNacional": true
+  },
+  {
+    "id": "ioma",
+    "nombre": "Instituto de Obra Médico Asistencial",
+    "tipo": "Obra Social Provincial",
+    "sigla": "IOMA",
+    "coberturaNacional": false
+  },
+  {
+    "id": "medife",
+    "nombre": "Medifé Asociación Civil",
+    "tipo": "Prepaga",
+    "sigla": "MEDIFE",
+    "coberturaNacional": true
+  },
+  {
+    "id": "sancor-salud",
+    "nombre": "SanCor Salud",
+    "tipo": "Prepaga",
+    "sigla": "SANCOR",
+    "coberturaNacional": true
+  },
+  {
+    "id": "omint",
+    "nombre": "Omint de Servicios de Salud",
+    "tipo": "Prepaga",
+    "sigla": "OMINT",
+    "coberturaNacional": true
+  },
+  {
+    "id": "medicus",
+    "nombre": "Medicus Medicina Prepaga",
+    "tipo": "Prepaga",
+    "sigla": "MEDICUS",
+    "coberturaNacional": true
+  },
+  {
+    "id": "accord-salud",
+    "nombre": "Accord Salud / Unión Personal",
+    "tipo": "Obra Social / Prepaga",
+    "sigla": "ACCORD / UP",
+    "codigoRNOS": "1-2640-1",
+    "coberturaNacional": true
+  },
+  {
+    "id": "osecac",
+    "nombre": "Obra Social de Empleados de Comercio y Actividades Civiles",
+    "tipo": "Obra Social Sindical",
+    "sigla": "OSECAC",
+    "codigoRNOS": "1-0620-3",
+    "coberturaNacional": true
+  },
+  {
+    "id": "osdepym",
+    "nombre": "Obra Social de Empresarios, Profesionales y Monotributistas",
+    "tipo": "Obra Social",
+    "sigla": "OSDEPYM",
+    "codigoRNOS": "4-0080-0",
+    "coberturaNacional": true
+  },
+  {
+    "id": "prevencion-salud",
+    "nombre": "Prevención Salud (Grupo Sancor Seguros)",
+    "tipo": "Prepaga",
+    "sigla": "PREVENCION",
+    "coberturaNacional": true
+  },
+  {
+    "id": "ospe",
+    "nombre": "Obra Social de Petroleros",
+    "tipo": "Obra Social",
+    "sigla": "OSPE",
+    "codigoRNOS": "1-1530-8",
+    "coberturaNacional": true
+  },
+  {
+    "id": "osprera",
+    "nombre": "Obra Social del Personal Rural y Estibadores de la República Argentina",
+    "tipo": "Obra Social",
+    "sigla": "OSPRERA",
+    "codigoRNOS": "1-1970-8",
+    "coberturaNacional": true
+  },
+  {
+    "id": "osuthgra",
+    "nombre": "Obra Social de la Unión de Trabajadores del Turismo, Hoteleros y Gastronómicos",
+    "tipo": "Obra Social",
+    "sigla": "OSUTHGRA",
+    "codigoRNOS": "1-0880-9",
+    "coberturaNacional": true
+  },
+  {
+    "id": "ospesca",
+    "nombre": "Obra Social de Choferes de Camiones",
+    "tipo": "Obra Social",
+    "sigla": "OSCHOCA",
+    "coberturaNacional": true
+  },
+  {
+    "id": "iosfa",
+    "nombre": "Instituto de Obra Social de las Fuerzas Armadas y de Seguridad",
+    "tipo": "Obra Social Nacional",
+    "sigla": "IOSFA",
+    "coberturaNacional": true
+  },
+  {
+    "id": "dosuba",
+    "nombre": "Dirección de Obra Social de la Universidad de Buenos Aires",
+    "tipo": "Obra Social Universitaria",
+    "sigla": "DOSUBA",
+    "coberturaNacional": false
+  }
+]
