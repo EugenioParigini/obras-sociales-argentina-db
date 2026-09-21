@@ -1,7 +1,7 @@
 {
   "name": "@mediflow/obras-sociales-argentina",
   "version": "1.1.0",
-  "description": "Dataset normalizado en JSON y CSV de 65+ Obras Sociales, Prepagas e Institutos Provinciales de Salud de Argentina.",
+  "description": "Dataset normalizado en JSON y CSV de obras sociales, prepagas e institutos de salud de Argentina.",
   "main": "index.js",
   "type": "module",
   "keywords": [
@@ -19,6 +19,6 @@
   "license": "MIT",
   "repository": {
     "type": "git",
-    "url": "git+https://github.com/EugenioParigini/obras-sociales-argentina.git"
+    "url": "git+https://github.com/EugenioParigini/obras-sociales-argentina-db.git"
   }
 }

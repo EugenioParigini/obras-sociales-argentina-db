@@ -1,115 +1,31 @@
-# Obras Sociales y Prepagas de Argentina (Dataset Open Source) 🇦🇷
+# Obras sociales y prepagas de Argentina
 
-[![license](https://img.shields.io/badge/license-MIT-green.svg)](https://github.com/EugenioParigini/obras-sociales-argentina)
-[![dataset-size](https://img.shields.io/badge/entidades-69%20obras%20sociales-blue.svg)](https://github.com/EugenioParigini/obras-sociales-argentina)
-[![format](https://img.shields.io/badge/format-JSON%20%26%20CSV-blue.svg)](https://mediflow.com.ar)
-[![maintained by](https://img.shields.io/badge/maintained%20by-MediFlow-2563eb.svg)](https://mediflow.com.ar)
+Dataset de MediFlow en JSON y CSV. Incluye agentes del seguro de salud, entidades de medicina prepaga, institutos provinciales y regímenes especiales. También conserva el registro interno `particular` para compatibilidad; este registro no es una entidad de cobertura de salud.
 
-Dataset estructurado, normalizado y actualizado en formatos **JSON** y **CSV** con los códigos **RNOS** oficiales, siglas, nombres completos, tipos de cobertura y jurisdicciones de **69 Obras Sociales Nacionales, Sindicales, Prepagas Privadas e Institutos Provinciales de Salud de la República Argentina** (Superintendencia de Servicios de Salud - SSSalud).
+Los datos se recopilan de las fuentes indicadas en `sourceOfficialUrl` y `sourceType` de cada registro. MediFlow no es un registro gubernamental. `lastVerified` indica la fecha de verificación de la fuente para el registro; no certifica que una entidad siga activa hoy.
 
-Desarrollado y mantenido por [MediFlow](https://mediflow.com.ar) — Plataforma integral de gestión médica, historia clínica digital y turnos online en Argentina.
+## Archivos
 
----
+- `obras-sociales-argentina.json`: registros canónicos, incluido `particular`.
+- `obras-sociales-argentina.csv`: los mismos registros en formato tabular, con protección frente a fórmulas de planilla.
+- `index.js`: búsqueda y filtrado en JavaScript.
+- `reconciliation-report.json`: conciliación de RNAS y RNEMP, con vínculos y casos ambiguos.
+- `generate-expanded-dataset.js`: verificación de esta copia publicada. La generación canónica se hace en MediFlow.
 
-## 📂 Contenido del Repositorio
+El directorio público muestra las entidades de cobertura de salud y omite `particular`. El número actual se calcula desde el JSON canónico durante la generación de la página. Los códigos `codigoRNAS` y `codigoRNOS` son cadenas cuando existe evidencia de registro; los sistemas provinciales pueden tener ambos campos en `null` y conservar un identificador histórico en `legacyId`.
 
-- **`obras-sociales-argentina.json`**: Dataset estructurado en JSON con 69 entidades de salud de todo el país.
-- **`obras-sociales-argentina.csv`**: Formato plano delimitado por comas, listo para importar en PostgreSQL, MySQL, Excel, SQLite o Pandas.
-- **`index.js`**: Helper para búsqueda y filtrado rápido en proyectos Node.js / JavaScript / TypeScript.
+`jurisdiccion` y `provincias` describen la clasificación administrativa del dataset. `coberturaNacional` y `status` quedan en `null` cuando la fuente no demuestra alcance territorial o estado operativo. No se debe interpretar una inscripción como prueba de vigencia, red prestacional o disponibilidad de servicios. Comprobá condiciones y cobertura con la entidad antes de tomar decisiones.
 
----
+RNEMP registra personas jurídicas de medicina prepaga; una marca pública puede corresponder a más de una inscripción y algunas no tienen vínculo inequívoco. `rnemp` sólo contiene números verificados. Las inscripciones sin enlace no se clasifican como inválidas. El detalle de las 190 inscripciones consultadas, los vínculos y las ambigüedades está en `reconciliation-report.json`.
 
-## 📋 Estructura de Datos
+## Ejemplo
 
-```json
-[
-  {
-    "id": "osde",
-    "nombre": "OSDE Binario",
-    "tipo": "Prepaga",
-    "sigla": "OSDE",
-    "codigoRNOS": "0-0010-0",
-    "coberturaNacional": true,
-    "jurisdiccion": "Nacional",
-    "web": "https://www.osde.com.ar"
-  },
-  {
-    "id": "ioma",
-    "nombre": "Instituto de Obra Médico Asistencial de la Provincia de Buenos Aires",
-    "tipo": "Obra Social Provincial",
-    "sigla": "IOMA",
-    "codigoRNOS": "Provincial-BA",
-    "coberturaNacional": false,
-    "jurisdiccion": "Buenos Aires",
-    "web": "https://www.ioma.gba.gob.ar"
-  },
-  {
-    "id": "osecac",
-    "nombre": "Obra Social de Empleados de Comercio y Actividades Civiles",
-    "tipo": "Obra Social Sindical",
-    "sigla": "OSECAC",
-    "codigoRNOS": "1-0620-3",
-    "coberturaNacional": true,
-    "jurisdiccion": "Nacional",
-    "web": "https://www.osecac.org.ar"
-  }
-]
+```js
+import { buscarObraSocial, getPorId } from './index.js';
+
+const resultados = buscarObraSocial('OSECAC');
+const ioma = getPorId('ioma');
+console.log(resultados[0].codigoRNAS, ioma.codigoRNAS);
 ```
 
----
-
-## 🏥 Cobertura de Entidades Incluidas
-
-### 1. Prepagas Nacionales
-OSDE, Swiss Medical, Galeno, SanCor Salud, Medifé, OMINT, Medicus, Avalian (ex ACA Salud), Prevención Salud, Accord Salud, Federada Salud, Hominis, Bristol Medicine, SIPSSA, Boreal, OSMECON.
-
-### 2. Obras Sociales Sindicales y de Grandes Padrones
-OSECAC (Comercio), Unión Personal (UPCN), OSMATA (Mecánicos), UOCRA (Construir Salud), OSUTHGRA (Gastronómicos), OSPSA (Sanidad), OSPLAD (Docentes), OSDOP (Docentes Privados), OSSEG (Seguros), OSPE (Petroleros), OSPEPRI / MEOPP, Luis Pasteur, La Bancaria (OSBA), OSFATLYF (Luz y Fuerza), OSFE (Ferroviaria), OSPAT (Turf), OSPIL (Lecheros - ATILRA), OSPIC (Caucho), OSPIDA (Imprenta), OSFYMT (Farmacéuticos y Bioquímicos), OSAPM (Visitadores Médicos), OSAM (Minería), OSA (Actores).
-
-### 3. Institutos Provinciales de Salud (24 Jurisdicciones)
-IOMA (Bs. As.), IAPOS (Santa Fe), Apross (Córdoba), OSEP (Mendoza), OSEP (Catamarca), IPS (Misiones), IPS (Salta), IOSCOR / IPS (Corrientes), INSSSEP (Chaco), IOSPER (Entre Ríos), DOSEP (San Luis), ISSN (Neuquén), IPROSS (Río Negro), SEROS / ISSyS (Chubut), ISJ (Jujuy), IOSEP (Santiago del Estero), SEMPRE (La Pampa), DOS (San Juan), APOS (La Rioja), ObSBA (CABA).
-
-### 4. Entidades Nacionales Especiales y Universitarias
-PAMI / INSSJP, IOSFA (Fuerzas Armadas), OSPJN (Poder Judicial de la Nación), DAS (Congreso de la Nación), DOSUBA (UBA), DASPU (UNC).
-
----
-
-## 🛠️ Cómo Usarlo
-
-### En Node.js / JavaScript:
-```javascript
-import { buscarObraSocial, getPorTipo } from './index.js';
-
-// Buscar por coincidencia parcial (nombre, sigla o RNOS)
-const resultados = buscarObraSocial('comercio');
-console.log(resultados[0].sigla); // "OSECAC"
-
-// Filtrar todas las prepagas o provinciales
-const provinciales = getPorTipo('Provincial');
-console.log(`Obras sociales provinciales: ${provinciales.length}`);
-```
-
-### En Python (Pandas):
-```python
-import pandas as pd
-
-df = pd.read_csv('obras-sociales-argentina.csv')
-prepagas = df[df['tipo'] == 'Prepaga']
-print(prepagas[['sigla', 'nombre', 'codigoRNOS']])
-```
-
----
-
-## 🤝 Cómo Contribuir
-Si querés corregir un código RNOS, actualizar una URL o sumar una mutual / obra social adicional:
-1. Hacé un **Fork** de este repositorio.
-2. Agregá la entidad a `generate-expanded-dataset.js` y ejecutá `node generate-expanded-dataset.js`.
-3. Enviá tu **Pull Request**.
-
----
-
-## 🚀 Mantenido por MediFlow
-Este dataset abierto forma parte de la infraestructura de validación de pacientes en [MediFlow](https://mediflow.com.ar), la plataforma de gestión médica y turnos online para profesionales de la salud y policonsultorios en Argentina.
-
-- 🌐 **Web:** [https://mediflow.com.ar](https://mediflow.com.ar)
-- 📄 **Licencia:** MIT (Libre uso comercial, académico y personal).
+El dataset está disponible bajo licencia MIT. Las correcciones de identidad, código o fuente deben documentarse con una fuente institucional comprobable.
